@@ -28,9 +28,9 @@ This metric is called **Varpi** ($\varpi$).
            Payload (Bytes Processed)
 ```
 
-* ** (Hyper-Efficient):** The best code is no code. You reused a register or computed a value procedurally. Zero transport cost.
-* ** (Massless):** Ideal linear flow. You moved 1 byte of structure to get 1 byte of payload (e.g., iterating a `u8` slice).
-* ** (Massive):** High structural resistance. You moved 64 bytes (a cache line) to read 4 bytes of payload, or chased a pointer to a cold page.
+* **(Hyper-Efficient):** The best code is no code. You reused a register or computed a value procedurally. Zero transport cost.
+* **(Massless):** Ideal linear flow. You moved 1 byte of structure to get 1 byte of payload (e.g., iterating a `u8` slice).
+* **(Massive):** High structural resistance. You moved 64 bytes (a cache line) to read 4 bytes of payload, or chased a pointer to a cold page.
 
 ## Usage
 
