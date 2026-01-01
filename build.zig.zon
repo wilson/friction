@@ -1,0 +1,17 @@
+.{
+    .name = .friction,
+    .version = "0.1.0",
+    .fingerprint = 0x120c180b324c3e14,
+
+    // This is a "Zero-Dependency" library so far.
+    .dependencies = .{},
+
+    // Anything not mentioned here is excluded from the manifest, and therefore download.
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "README.md",
+        "LICENSE",
+    },
+}
